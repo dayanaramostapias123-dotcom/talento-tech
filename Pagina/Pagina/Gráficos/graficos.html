@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exoires S.A.S</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <link rel="stylesheet" href="graficos.css">
+</head>
+<body>
+    <div id="contenedor-navegacion"></div>
+    <div class="container">
+        <div class="header fade-in">
+            <h1>Gráficas de Comercio Internacional</h1>
+            <p>Análisis detallado de importaciones y exportaciones</p>
+        </div>
+
+        <div class="dashboard">
+            <div class="chart-card fade-in">
+                <h3 class="chart-title">Volumen de Comercio por Trimestre</h3>
+                <div class="chart-container">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card fade-in">
+                <h3 class="chart-title">Distribución por Categorías de Productos</h3>
+                <div class="chart-container">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="data-section fade-in">
+            <h3 class="chart-title">Indicadores Clave de Rendimiento</h3>
+            <div class="data-grid">
+                <div class="data-item">
+                    <span class="data-value">$2.4M</span>
+                    <div class="data-label">Exportaciones Totales</div>
+                    <div class="trend up">↑ +15.2%</div>
+                </div>
+                
+                <div class="data-item">
+                    <span class="data-value">$1.8M</span>
+                    <div class="data-label">Importaciones Totales</div>
+                    <div class="trend up">↑ +8.7%</div>
+                </div>
+                
+                <div class="data-item">
+                    <span class="data-value">$600K</span>
+                    <div class="data-label">Balance Comercial</div>
+                    <div class="trend up">↑ +23.5%</div>
+                </div>
+                
+                <div class="data-item">
+                    <span class="data-value">47</span>
+                    <div class="data-label">Países Activos</div>
+                    <div class="trend up">↑ +12.8%</div>
+                </div>
+                
+                <div class="data-item">
+                    <span class="data-value">156</span>
+                    <div class="data-label">Operaciones</div>
+                    <div class="trend down">↓ -3.2%</div>
+                </div>
+                
+                <div class="data-item">
+                    <span class="data-value">92.5%</span>
+                    <div class="data-label">Tasa de Éxito</div>
+                    <div class="trend up">↑ +2.1%</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-summary">
+            <div class="summary-card fade-in">
+                <div class="summary-title">Crecimiento Anual</div>
+                <div class="summary-value">+18.3%</div>
+                <div class="summary-change">Mejor desempeño en 3 años</div>
+            </div>
+            
+            <div class="summary-card fade-in">
+                <div class="summary-title">Nuevos Mercados</div>
+                <div class="summary-value">12</div>
+                <div class="summary-change">Expansión internacional</div>
+            </div>
+            
+            <div class="summary-card fade-in">
+                <div class="summary-title">Eficiencia Operativa</div>
+                <div class="summary-value">95.2%</div>
+                <div class="summary-change">Optimización continua</div>
+            </div>
+        </div>
+    </div>
+    <div id="contenedor-pie"></div>
+    <script src="/respaldo.js"></script>  
+    <script src="graficos.js"></script>
+</body>
+</html>
+</body>
+
+</html>
+
+
